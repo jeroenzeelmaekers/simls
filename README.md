@@ -41,8 +41,8 @@ cargo install simls
 ### Homebrew
 
 ```shell
-brew tap jeroenzeelmaekers/simls https://github.com/jeroenzeelmaekers/simls
-brew install jeroenzeelmaekers/simls/simls
+brew tap jeroenzeelmaekers/tap
+brew install simls
 ```
 
 [downloads-badge]: https://img.shields.io/github/downloads/jeroenzeelmaekers/simls/total?color=green&style=flat
